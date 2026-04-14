@@ -1,0 +1,305 @@
+:root {
+    --blanco: #ffffff;
+    --negro: #212121;
+    --primario: rgba(255, 193, 7, 1);
+    --secundario: #0097a7; 
+    --gris: #757575;
+    --fondo-body: #eef2f5; 
+    --fuente-principal: 3.8rem;
+}
+
+html {
+    font-size: 62.5%; 
+    box-sizing: border-box; 
+}
+
+*, *:before, *:after { 
+    box-sizing: inherit;
+}
+
+body {
+    font-size: 1.6rem; 
+    font-family: 'Krub', sans-serif;
+    margin: 0;
+    background-color: var(--fondo-body);
+}
+
+.contenedor {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+.titulo {
+    text-align: center;
+    font-size: 3.5rem;
+    margin-top: 3rem; 
+    margin-bottom: 3rem; 
+}
+
+.titulo span {
+    font-size: 2rem;
+    font-weight: 400; 
+}
+
+.nav-bg {
+    background-color: var(--secundario);
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.navegacion-principal {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navegacion-principal a {
+    display: block;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: 700;
+    padding: 1.2rem 0;
+    text-align: center;
+    flex: 1; 
+}
+
+.navegacion-principal a:hover {
+    background-color: var(--primario);
+    color: var(--negro);
+    transition: background-color 0.3s ease;
+}
+
+.seccion-sistema {
+    background-image: url('sistema.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center center; 
+    height: 450px; 
+    position: relative;
+    margin-bottom: 4rem;
+}
+
+.contenido-sistema {
+    position: absolute;
+    background-color: rgba(0, 0, 0, 0.6); 
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-sistema h2, 
+.contenido-sistema p {
+    color: var(--blanco);
+    margin: 0;
+}
+
+.contenido-sistema h2 {
+    font-size: 3.5rem;
+}
+
+.ubicacion {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+.boton {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    padding: 1rem 3rem;
+    font-size: 2rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 0.5rem;
+    border: none;
+}
+
+.boton:hover {
+    background-color: var(--primario);
+    color: var(--negro);
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.pdf-visor {
+    width: 70%;         
+    height: 600px;      
+    display: block;     
+    margin: 0 auto;     
+    border: 2px solid var(--secundario); 
+}
+
+
+
+main {
+    background-color: var(--blanco);
+    padding: 4rem;
+    border-radius: 1rem 1rem 0 0;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 0; 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+#contacto {
+    background-color: var(--blanco);
+    padding: 4rem;
+    border-radius: 0 0 1rem 1rem;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 4rem;
+    margin-top: 0; 
+}
+
+
+
+main > h2, main > table {
+    width: 100%;
+    text-align: center;
+}
+
+main > h2 {
+    margin-bottom: 4rem;
+}
+
+main > section {
+    width: 30%;
+    text-align: center;
+}
+
+main > section h3 {
+    color: var(--secundario);
+}
+
+
+main > section::before {
+    content: '';
+    display: block;
+    width: 100px;
+    height: 100px;
+    background-color: var(--primario);
+    border-radius: 50%;
+    margin: 0 auto 1.5rem auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 50%; 
+}
+
+main > section:nth-of-type(1)::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke-width='1.5' stroke='%23212121' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='none' d='M0 0h24v24H0z' fill='none'/%3E%3Cpath d='M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25' /%3E%3Ccircle cx='8.5' cy='10.5' r='1' fill='currentColor' /%3E%3Ccircle cx='12.5' cy='7.5' r='1' fill='currentColor' /%3E%3Ccircle cx='16.5' cy='10.5' r='1' fill='currentColor' /%3E%3C/svg%3E");
+}
+
+main > section:nth-of-type(2)::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke-width='1.5' stroke='%23212121' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='none' d='M0 0h24v24H0z' fill='none'/%3E%3Crect x='7' y='4' width='10' height='16' rx='1' /%3E%3Cline x1='11' y1='5' x2='13' y2='5' /%3E%3Cline x1='12' y1='17' x2='12.01' y2='17' /%3E%3C/svg%3E");
+}
+
+main > section:nth-of-type(3)::before {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke-width='1.5' stroke='%23212121' fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke='none' d='M0 0h24v24H0z' fill='none'/%3E%3Crect x='3' y='5' width='18' height='14' rx='3' /%3E%3Cline x1='3' y1='10' x2='21' y2='10' /%3E%3Cline x1='7' y1='15' x2='7.01' y2='15' /%3E%3Cline x1='11' y1='15' x2='13' y2='15' /%3E%3C/svg%3E");
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 4rem;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+th {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    text-transform: uppercase;
+}
+
+
+#contacto h2 {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 3rem;
+}
+
+form {
+    background-color: var(--gris);
+    padding: 4rem;
+    border-radius: 1rem;
+    max-width: 80rem;
+    margin: 0 auto;
+}
+
+form legend {
+    color: var(--primario);
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+}
+
+form label {
+    color: var(--blanco);
+    font-weight: bold;
+}
+
+form input[type="text"],
+form input[type="email"],
+form textarea {
+    width: 100%;
+    padding: 1.5rem;
+    margin-top: 0.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    font-family: 'Krub', sans-serif;
+}
+
+form textarea {
+    height: 15rem;
+    resize: none;
+}
+
+form input[type="submit"] {
+    background-color: var(--secundario);
+    color: var(--blanco);
+    border: none;
+    padding: 1.5rem 4rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    float: right; 
+    margin-top: 1rem;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--primario);
+    color: var(--negro);
+    transition: background-color 0.3s ease;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+fieldset::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+footer p {
+    text-align: center;
+}

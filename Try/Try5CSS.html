@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseñador Freelancer</title>
+
+    <link rel="preload" href="normalize.css" as="style">
+    <link rel="stylesheet" href="normalize.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Krub:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="preload" href="36_styles.css" as="style">
+    <link rel="stylesheet" href="36_styles.css">
+</head>
+
+<body>
+    <header class="contenedor">
+        <h1 class="titulo">
+            Alvarado Reyes Jethsay Alfonso
+            <span>Freelancer</span>
+        </h1>
+    </header>
+
+    <div class="nav-bg">
+        <nav class="navegacion-principal contenedor">
+            <a href="Try5CSS.html">Inicio</a> 
+            <a href="Try6_Sobre_nosotros.html">Sobre Nosotros</a> 
+            <a href="Try7_clientes.html">Clientes</a> 
+            <a href="Try5CSS.html#contacto">Contacto</a>
+        </nav>
+    </div>
+
+    <section class="seccion-sistema">
+        <div class="contenido-sistema">
+            <h2>Diseño y Desarrollo Web Freelancer</h2>
+            
+            <div class="ubicacion">
+                <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-map-pin" width="40" height="40" viewBox="0 0 24 24" stroke-width="1.5" stroke="#ffc107" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                    <circle cx="12" cy="11" r="3" />
+                    <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0z" />
+                </svg>
+                <p>México, CDMX</p>
+            </div>
+
+            <a class="boton" href="#contacto">Contactar</a>
+        </div>
+    </section>
+
+    <main class="contenedor">
+        <h2>Mis Servicios</h2>
+
+        <section>
+            <h3>Diseño Web</h3>
+            <p>
+                Desarrollo páginas web informativas y modernas utilizando tecnologías actuales,
+                asegurando que el sitio sea atractivo, funcional y fácil de navegar para los usuarios.
+            </p>
+        </section>
+
+        <section>
+            <h3>Aplicaciones Móviles</h3>
+            <p>
+                Diseño aplicaciones móviles sencillas enfocadas en ofrecer soluciones digitales
+                prácticas que permitan mejorar la interacción con los clientes.
+            </p>
+        </section>
+
+        <section>
+            <h3>E-Commerce</h3>
+            <p>
+                Desarrollo tiendas en línea con carrito de compras, permitiendo a los negocios
+                vender productos o servicios a través de internet de forma sencilla.
+            </p>
+        </section>
+
+        <h2>Tabla de Servicios y Precios</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Servicio</th>
+                    <th>Descripción</th>
+                    <th>Precio Aproximado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Diseño Web</td>
+                    <td>Página web informativa responsive</td>
+                    <td>$3,000 MXN</td>
+                </tr>
+                <tr>
+                    <td>Aplicación Móvil</td>
+                    <td>Aplicación básica para Android</td>
+                    <td>$5,000 MXN</td>
+                </tr>
+                <tr>
+                    <td>E-Commerce</td>
+                    <td>Tienda en línea con carrito de compras</td>
+                    <td>$7,000 MXN</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <section id="contacto" class="contenedor">
+        <h2>Contacto</h2>
+        <form>
+            <fieldset>
+                <legend>Contáctame llenando todos los campos</legend>
+                
+                <div>
+                    <label>Nombre</label><br>
+                    <input type="text" name="nombre" placeholder="Tu nombre" required>
+                </div>
+                <br>
+                
+                <div>
+                    <label>Email</label><br>
+                    <input type="email" name="correo" placeholder="Tu correo" required>
+                </div>
+                <br>
+                
+                <div>
+                    <label>Mensaje</label><br>
+                    <textarea name="mensaje" placeholder="Escribe tu mensaje"></textarea>
+                </div>
+                <br>
+                
+                <div>
+                    <input type="submit" value="Enviar">
+                </div>
+            </fieldset>
+        </form>
+    </section>
+
+    <footer class="contenedor">
+        <p>Todos los derechos reservados. Alvarado Reyes Jethsay Alfonso</p>
+    </footer>
+</body>
+</html>
